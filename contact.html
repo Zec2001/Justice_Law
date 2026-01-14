@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Justice Law Firm in Lusaka, Zambia. Schedule a free consultation for corporate law, family law, criminal defense, real estate, and civil litigation services.">
+    <title>Contact Us - Justice Law Firm</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.HTML" class="logo">Justice Law</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.HTML">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="section">
+            <h2>Get In Touch</h2>
+            <p style="text-align: center; margin-bottom: 3rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+                We're here to help you with all your legal needs. Fill out the form below or contact us directly using the information provided.
+            </p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; margin-bottom: 4rem;">
+                <div class="card">
+                    <h3 style="color: #d4af37; margin-bottom: 1rem;">📍 Office Location</h3>
+                    <p><strong>Address:</strong><br>
+                    123 Legal Avenue<br>
+                    Lusaka, Zambia</p>
+                </div>
+                <div class="card">
+                    <h3 style="color: #d4af37; margin-bottom: 1rem;">📞 Contact Information</h3>
+                    <p><strong>Phone:</strong> +260 123 456 789<br>
+                    <strong>Email:</strong> info@justicelaw.co.zm<br>
+                    <strong>Hours:</strong> Mon-Fri 8AM-6PM</p>
+                </div>
+                <div class="card">
+                    <h3 style="color: #d4af37; margin-bottom: 1rem;">💼 Consultation</h3>
+                    <p>Schedule a free consultation to discuss your legal needs. We're available for in-person and virtual meetings.</p>
+                </div>
+            </div>
+            <form class="contact-form" action="process_contact.php" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Needed</label>
+                    <select id="service" name="service" style="width: 100%; padding: 1rem; border: 1px solid #ddd; border-radius: 5px; font-family: inherit;">
+                        <option value="">Select a service</option>
+                        <option value="corporate">Corporate Law</option>
+                        <option value="family">Family Law</option>
+                        <option value="criminal">Criminal Defense</option>
+                        <option value="real-estate">Real Estate Law</option>
+                        <option value="civil">Civil Litigation</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="cta-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Justice Law Firm</h3>
+                <p>Delivering justice with integrity, compassion, and unwavering commitment for over 25 years.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.HTML">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>123 Legal Avenue<br>Lusaka, Zambia</p>
+                <p>Phone: +260 123 456 789<br>Email: info@justicelaw.co.zm</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Justice Law Firm. All rights reserved. Lusaka, Zambia.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
